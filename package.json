@@ -65,7 +65,7 @@
     "test:dep-weakness-review-session": "node scripts/test-dep-weakness-review-session.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.54.2",
+    "@playwright/test": "^1.65.2",
     "http-server": "^14.1.1",
     "prettier": "^3.8.3"
   }
